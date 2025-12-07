@@ -17,6 +17,7 @@ export default function HomeScreen() {
           style={styles.reactLogo}
         />
       }>
+      <ThemedView style={styles.stepContainer}> <Link href="/chat"> <Link.Trigger> <ThemedText type="subtitle">Go to Chat</ThemedText> </Link.Trigger> </Link> </ThemedView>
       <ThemedView style={styles.titleContainer}>
         <ThemedText type="title">Welcome!</ThemedText>
         <HelloWave />
